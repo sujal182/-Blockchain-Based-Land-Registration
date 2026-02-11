@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blockchain Land Registry</title>
+</head>
+<body>
+
+<h2>Register Land</h2>
+<form action="/register" method="post">
+    Land ID: <input type="number" name="land_id"><br>
+    Location: <input type="text" name="location"><br>
+    Area: <input type="number" name="area"><br>
+    <button type="submit">Register</button>
+</form>
+
+<hr>
+
+<h2>Transfer Ownership</h2>
+<form action="/transfer" method="post">
+    Land ID: <input type="number" name="land_id"><br>
+    New Owner Address: <input type="text" name="new_owner"><br>
+    <button type="submit">Transfer</button>
+</form>
+
+</body>
+</html>
